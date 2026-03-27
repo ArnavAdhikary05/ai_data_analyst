@@ -1,4 +1,5 @@
-# AI Data Analyst
+# NL2SQL Engine
+The AI Data Analyst
 
 An AI-powered natural language to SQL query engine that allows users to ask questions about their data in plain English and get instant results.
 
